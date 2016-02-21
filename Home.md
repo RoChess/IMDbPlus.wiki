@@ -35,7 +35,7 @@ Please see the '[Installation](https://github.com/RoChess/IMDbPlus/wiki/Installa
 
 IMDb+ needs constant updating to remain functional. It is sometimes only possible to fix a problem if it can be reproduced or if a log file contains the information needed. To that extend you can [assist with debugging](https://github.com/RoChess/IMDbPlus/wiki/Issues-Debugging) if you notice an issue.
 
-The [main forum](http://forum.team-mediaportal.com/forums/imdb.554/) is a good place to visit as well.
+The [IMDb+ forum](http://forum.team-mediaportal.com/forums/imdb.554/) is a good place to visit as well.
 
 ---
 # Why do I need this #
