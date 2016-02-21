@@ -8,7 +8,7 @@ You can update any older installation of MediaPortal easy, so please make sure y
 
 # MovingPictures #
 
-This plugin expands MovingPictures, so you need to have this installed already. If this is a fresh install then do not add any import path to MovingPictures just yet. Wait till you are done with configurating all the options via the IMDb+ plugin, so that each new imported movie will use the settings you want. On an existing collection you can simply use the 'Force IMDb+' option to convert all the movies already imported into MovingPictures and then via a refresh they will all be updated according to your IMDb+ preference. For more information on an existing collection please read more at [InstallPlugin#What\_to\_do\_for\_an\_existing\_collection](InstallPlugin#What_to_do_for_an_existing_collection.md)
+This plugin expands MovingPictures, so you need to have this installed already. If this is a fresh install then do not add any import path to MovingPictures just yet. Wait till you are done with configurating all the options via the IMDb+ plugin, so that each new imported movie will use the settings you want. On an existing collection you can simply use the 'Force IMDb+' option to convert all the movies already imported into MovingPictures and then via a refresh they will all be updated according to your IMDb+ preference. For more information on an existing collection please jump to the '[existing collection](https://github.com/RoChess/IMDbPlus/wiki/Installation#what-to-do-for-an-existing-collection)' section.
 
 # MPEI package #
 
@@ -117,7 +117,7 @@ To show you the differences, here is a before and after of a test-collection:
 
 # Foreign Users #
 
-There is now support for foreign information for title, summary, language, genres and certifications for German (imdb.de), French (imdb.fr), Italian (imdb.it), Portugese (imdb.pt), Spanish (imdb.es), Icelandic (kvikmyndir.is), Swedish (filmtipset.se) and Dutch (moviemeter.nl).
+There is support for foreign information for title, summary, language, genres and certifications for Icelandic (kvikmyndir.is), Swedish (filmtipset.se) and Dutch (moviemeter.nl). Amazon has dropped support for German (imdb.de), French (imdb.fr), Italian (imdb.it), Portugese (imdb.pt), and Spanish (imdb.es) so those languages are unfortunately no longer functional for title and summary.
 
 You can adjust the option for this inside the IMDb+ plugin near the bottom. But by default MovingPictures will be using a scraper that auto matches your language, so please adjust the option to force a Manual scraper source at the Importer tab. And do not yet add an import path on a new installation. Otherwise the moment you would start MediaPortal to change the IMDb+ options, the MovingPictures plugin will immediatly start importing movies, and the default IMDb+ language is 'English'.
 
