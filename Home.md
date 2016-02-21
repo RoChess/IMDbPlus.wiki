@@ -1,6 +1,10 @@
-
-
 # Introduction #
+
+* [Installation](https://github.com/RoChess/IMDbPlus/wiki/Home/_edit#installation)
+* [Help fix IMDb+](https://github.com/RoChess/IMDbPlus/wiki#help-fix-imdb)
+* [Why do I need this?](https://github.com/RoChess/IMDbPlus/wiki#why-do-i-need-this)
+* [Ratings](https://github.com/RoChess/IMDbPlus/wiki#ratings)
+* [Additional Skins](https://github.com/RoChess/IMDbPlus/wiki#additional-skins)
 
 IMDb+ scraper enables English titles, RottenTomatoes ratings, title grouping and many other features.
 
@@ -32,6 +36,7 @@ Please see the '[Installation](https://github.com/RoChess/IMDbPlus/wiki/Installa
 IMDb+ needs constant updating to remain functional. It is sometimes only possible to fix a problem if it can be reproduced or if a log file contains the information needed. To that extend you can [assist with debugging](https://github.com/RoChess/IMDbPlus/wiki/Issues-Debugging) if you notice an issue.
 
 The [main forum](http://forum.team-mediaportal.com/forums/imdb.554/) is a good place to visit as well.
+
 ---
 # Why do I need this #
 
