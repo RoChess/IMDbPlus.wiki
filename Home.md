@@ -9,8 +9,8 @@
 IMDb+ scraper enables English titles, RottenTomatoes ratings, title grouping and many other features.
 
 Minimum Requirements IMDb+ Plugin:
-  * MediaPortal v1.2.x
-  * MovingPictures v1.2.x
+  * [MediaPortal](https://github.com/RoChess/IMDbPlus/wiki/MediaPortal) v1.2.x
+  * [MovingPictures](https://github.com/RoChess/IMDbPlus/wiki/MovingPictures) v1.2.x
 
 Donations are welcome:
 
