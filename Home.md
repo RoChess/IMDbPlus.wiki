@@ -1,6 +1,6 @@
 # Introduction #
 
-* [Installation](https://github.com/RoChess/IMDbPlus/wiki/Home/_edit#installation)
+* [Installation](https://github.com/RoChess/IMDbPlus/wiki#installation)
 * [Help fix IMDb+](https://github.com/RoChess/IMDbPlus/wiki#help-fix-imdb)
 * [Why do I need this?](https://github.com/RoChess/IMDbPlus/wiki#why-do-i-need-this)
 * [Ratings](https://github.com/RoChess/IMDbPlus/wiki#ratings)
