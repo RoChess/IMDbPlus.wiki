@@ -1,4 +1,3 @@
-Welcome to the IMDbPlus wiki!
 
 
 # Introduction #
@@ -21,16 +20,19 @@ and much appreciated!!
 
 # Installation #
 
-Please use the 'Downloads' tab to get the MPEI package for the IMDb+ plugin. It is also easy to install it via the 'MediaPortal Extension Installer' shortcut on your desktop (if the IMDb+ plugin is not listed under 'Known Extensions', then go to the Options tab and manually update the MPEI list first). This will add the IMDb+ plugin to your MediaPortal installation. The next time you then start MediaPortal the IMDb+ plugin will check to see if the IMDb+ scraper script is installed in MovingPictures.
+Please use the '[Releases](https://github.com/RoChess/IMDbPlus/releases)' tab to get the MPEI package for the IMDb+ plugin. It is also easy to install it via the 'MediaPortal Extension Installer' shortcut on your desktop (if the IMDb+ plugin is not listed under 'Known Extensions', then go to the Options tab and manually update the MPEI list first). This will add the IMDb+ plugin to your MediaPortal installation. The next time you then start MediaPortal the IMDb+ plugin will check to see if the IMDb+ scraper script is installed in MovingPictures.
 
 It will automatically install the latest IMDb+ scraper script and configure it as the primary source of your movies. Every 24 hours it will check to see if a new version has been released and automatically upgrade it for you. All these options will be configurable in the future, but for now it is set to full auto.
 
-Please see the InstallPlugin wiki entry for more information.
-
+Please see the '[Installation](https://github.com/RoChess/IMDbPlus/wiki/Installation)' wiki entry for more information.
 
 ---
+# Help fix IMDb+ #
 
+IMDb+ needs constant updating to remain functional. It is sometimes only possible to fix a problem if it can be reproduced or if a log file contains the information needed. To that extend you can [assist with debugging](https://github.com/RoChess/IMDbPlus/wiki/Issues-Debugging) if you notice an issue.
 
+The [main forum](http://forum.team-mediaportal.com/forums/imdb.554/) is a good place to visit as well.
+---
 # Why do I need this #
 
 If you use Moving-Pictures and want all your movie titles in English, then this is 'the' scraper for you. It is the first scraper to support custom options, allowing you to change the way this scraper works.
@@ -52,8 +54,6 @@ The scraper forces English title on foreign movies. For example the movie **[Chi
   * Enable 'Original Title' option via the IMDb+ plugin to import the same movie as "Chin gei bin".
   * Enable 'Add Foreign Title' option for "Vampire Effect (Chin gei bin)".
   * Enable 'Foreign Title First' option for "Chin gei bin (Vampire Effect)".
-
-To install this scraper in Moving-Pictures, please follow the instructions at **WikiInstallScraper**.
 
 
 ---
