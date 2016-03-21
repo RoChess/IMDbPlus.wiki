@@ -20,6 +20,8 @@ Open MediaPortal configuration and select the 'General' menu entry. Verify or ad
 
 Now launch Moving-Pictures configuration with the shortcut on your desktop.
 
+(Please verify that Moving-Pictures v1.8.2 or above is in use via the "About" tab for optimized log results)
+
   * Go to the "Importer Settings" tab:
 
 > ![http://blixy.net/mp/FAQ.MovingPictures.1a_Importer.Settings.png](http://blixy.net/mp/FAQ.MovingPictures.1a_Importer.Settings.png)
