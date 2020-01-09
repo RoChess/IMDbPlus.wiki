@@ -5,6 +5,7 @@
 * [Why do I need this?](https://github.com/RoChess/IMDbPlus/wiki#why-do-i-need-this)
 * [Ratings](https://github.com/RoChess/IMDbPlus/wiki#ratings)
 * [Additional Skins](https://github.com/RoChess/IMDbPlus/wiki#additional-skins)
+  * [Skin Extras](https://github.com/RoChess/IMDbPlus/wiki#skin-extras)
 
 IMDb+ scraper enables English titles, RottenTomatoes ratings, title grouping and many other features.
 
