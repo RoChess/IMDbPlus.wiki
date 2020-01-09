@@ -95,7 +95,7 @@ If 'Single Score' is disabled and the 'IMDb Score' setting is enabled then the a
 
 More and more skins are adding support for the IMDb+ plugin, such as the popular aMPed and StreamedMP skins.
 
-<img src='https://rochess.com/mp/Plugin.IMDb+.aMPed.jpg' width='360' height='288' />
+![https://rochess.com/mp/Plugin.IMDb+.aMPed.jpg](https://rochess.com/mp/Plugin.IMDb+.aMPed.jpg)
 _(aMPed)_
 
 ![https://rochess.com/mp/Plugin.IMDb+.StreamedMP.jpg](https://rochess.com/mp/Plugin.IMDb+.StreamedMP.jpg)
