@@ -24,21 +24,21 @@ Now launch Moving-Pictures configuration with the shortcut on your desktop.
 
   * Go to the "Importer Settings" tab:
 
-> ![http://blixy.net/mp/FAQ.MovingPictures.1a_Importer.Settings.png](http://blixy.net/mp/FAQ.MovingPictures.1a_Importer.Settings.png)
+> ![https://rochess.com/mp/FAQ.MovingPictures.1a_Importer.Settings.png](https://rochess.com/mp/FAQ.MovingPictures.1a_Importer.Settings.png)
 
   * Adjust the radio button to "Manually Manage" the data source scrapers:
 
-> ![http://blixy.net/mp/FAQ.MovingPictures.1b_Manually.Manage.png](http://blixy.net/mp/FAQ.MovingPictures.1b_Manually.Manage.png)
+> ![https://rochess.com/mp/FAQ.MovingPictures.1b_Manually.Manage.png](https://rochess.com/mp/FAQ.MovingPictures.1b_Manually.Manage.png)
 
   * Use the "Movie Details Data Sources" button to open the following:
 
-> ![http://blixy.net/mp/FAQ.MovingPictures.1c_Movie.Details.Data.Sources.png](http://blixy.net/mp/FAQ.MovingPictures.1c_Movie.Details.Data.Sources.png)
+> ![https://rochess.com/mp/FAQ.MovingPictures.1c_Movie.Details.Data.Sources.png](https://rochess.com/mp/FAQ.MovingPictures.1c_Movie.Details.Data.Sources.png)
 
   * Then use the gear icon to select the following option:
 
-> ![http://blixy.net/mp/FAQ.MovingPictures.1e_Scraper.Enable.Debug.Mode.png](http://blixy.net/mp/FAQ.MovingPictures.1e_Scraper.Enable.Debug.Mode.png)
+> ![https://rochess.com/mp/FAQ.MovingPictures.1e_Scraper.Enable.Debug.Mode.png](https://rochess.com/mp/FAQ.MovingPictures.1e_Scraper.Enable.Debug.Mode.png)
 
-This will activate the scraper-script debug mode, which you can verify via: ![http://blixy.net/mp/FAQ.MovingPictures.1f_Scraper.Debug.Enabled.png](http://blixy.net/mp/FAQ.MovingPictures.1f_Scraper.Debug.Enabled.png)
+This will activate the scraper-script debug mode, which you can verify via: ![https://rochess.com/mp/FAQ.MovingPictures.1f_Scraper.Debug.Enabled.png](https://rochess.com/mp/FAQ.MovingPictures.1f_Scraper.Debug.Enabled.png)
 
 
 # Getting the log file #
